@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>خطبة عن أهمية الرياضة</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      line-height: 1.8;
+      background: #f7f7f7;
+      margin: 0;
+      padding: 0;
+      color: #222;
+    }
+    .container {
+      max-width: 800px;
+      background: #fff;
+      margin: 60px auto;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      transition: font-size 0.3s ease;
+    }
+    .controls {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      display: flex;
+      gap: 10px;
+      background: rgba(255,255,255,0.8);
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+    button {
+      padding: 8px 14px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      background: #007bff;
+      color: #fff;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="content">
+    <h1 style="text-align:center; color:#007bff;">أهمية الرياضة في حياتنا</h1>
+    <p>الحمد لله الذي أنعم علينا بنعمة الصحة والعافية، وجعل أجسادنا أمانةً يجب علينا أن نحافظ عليها، وأشهد أن لا إله إلا الله وحده لا شريك له، وأشهد أن محمدًا عبده ورسوله، صلى الله عليه وعلى آله وصحبه وسلم تسليمًا كثيرًا.</p>
+    <p>أما بعد، أيها الإخوة والأخوات، يا شباب الأمة ومستقبلها، أوصيكم ونفسي بتقوى الله في السر والعلن، فإنها زاد المؤمن، وأساس قوته، واعلموا أن أجسادنا أمانة من الله، وأن من تمام شكر النعمة أن نحافظ عليها، ومن أعظم ما يحافظ على الجسد والعقل معًا ممارسة الرياضة.</p>
+    <p>الرياضة ليست مجرد هواية، بل هي أسلوب حياة، فهي تُنشّط الجسد، وتقوّي القلب، وتنشّط الدورة الدموية، وتُصفّي الذهن، وتُبعد عنّا الكسل والهمّ والمرض. وقد قال رسول الله ﷺ: <q>المؤمن القوي خيرٌ وأحبّ إلى الله من المؤمن الضعيف، وفي كلٍّ خير.</q> ففي هذا الحديث الشريف دعوة واضحة لأن نكون أقوياء في أجسامنا وعقولنا وإرادتنا.</p>
+    <p>أيها الأحبة، كم من شابٍّ ضيّع صحته بالكسل والسهر وقلة الحركة، وكم من آخرٍ عاش سعيدًا نشيطًا بفضل الرياضة المنتظمة! إن الرياضة تُعلّمنا الانضباط، والروح الجماعية، والصبر، وتُبعدنا عن العادات السيئة، وتزرع فينا حب التحدي والمثابرة.</p>
+    <p>إنّ الأمم المتقدمة تهتم بالرياضة لأنها رمز للحضارة والتطور، فهي تُنشئ أجيالًا قوية قادرة على العمل والبناء والدفاع عن أوطانها. ونحن أمة الإسلام أولى بذلك، لأن ديننا يحثّ على القوة والنشاط، قال تعالى: <q>وأعدّوا لهم ما استطعتم من قوة.</q></p>
+    <p>أيها الإخوة الكرام، لنبدأ من اليوم بتغيير عاداتنا، لنخصص وقتًا يوميًا لممارسة الرياضة، ولو نصف ساعة فقط، نُنشّط بها أجسامنا، وننعش بها عقولنا، فالعقل السليم في الجسم السليم، ومن ضيّع صحته فقد ضيّع أغلى ما يملك.</p>
+    <p><strong>اللهم ارزقنا القوة في أجسادنا، والنشاط في أوقاتنا، والحرص على ما ينفعنا، واصرف عنا الكسل والضعف يا أكرم الأكرمين.</strong></p>
+    <p style="text-align:center;">والحمد لله رب العالمين.</p>
+  </div>
+
+  <div class="controls">
+    <button onclick="changeFontSize(1)">تكبير الخط</button>
+    <button onclick="changeFontSize(-1)">تصغير الخط</button>
+    <button onclick="resetFontSize()">إعادة الضبط</button>
+    <button onclick="copyText()">نسخ النص</button>
+    <button onclick="downloadPDF()">تحميل PDF</button>
+  </div>
+
+  <script>
+    let currentSize = 18;
+    const container = document.getElementById('content');
+    container.style.fontSize = currentSize + 'px';
+
+    function changeFontSize(delta) {
+      currentSize += delta;
+      if (currentSize < 12) currentSize = 12;
+      if (currentSize > 40) currentSize = 40;
+      container.style.fontSize = currentSize + 'px';
+    }
+
+    function resetFontSize() {
+      currentSize = 18;
+      container.style.fontSize = currentSize + 'px';
+    }
+
+    function copyText() {
+      const text = container.innerText;
+      navigator.clipboard.writeText(text).then(() => {
+        alert('تم نسخ النص بنجاح!');
+      }).catch(() => {
+        alert('حدث خطأ أثناء النسخ.');
+      });
+    }
+
+    function downloadPDF() {
+      const element = document.getElementById('content');
+      const opt = {
+        margin: 1,
+        filename: 'خطبة_أهمية_الرياضة.pdf',
+        html2canvas: { scale: 2 },
+        jsPDF: { unit: 'in', format: 'a4', orientation: 'portrait' }
+      };
+      html2pdf().set(opt).from(element).save();
+    }
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</body>
+</html>
